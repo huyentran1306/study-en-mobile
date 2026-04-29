@@ -1,0 +1,24 @@
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8]
+  - alert [ref=e11]
+  - generic [ref=e21]:
+    - generic [ref=e22]: 🎮
+    - heading "Xin chào, TestPlayer!" [level=2] [ref=e23]
+    - paragraph [ref=e24]: Chọn avatar của bạn 🎨
+    - generic [ref=e26]:
+      - button "🐱" [ref=e27]
+      - button "🐰" [ref=e28]
+      - button "🦊" [ref=e29]
+      - button "🐼" [ref=e30]
+      - button "🐸" [ref=e31]
+      - button "🦋" [ref=e32]
+      - button "🌸" [ref=e33]
+      - button "⭐" [ref=e34]
+      - button "🎀" [ref=e35]
+      - button "🦄" [ref=e36]
+      - button "🍭" [ref=e37]
+      - button "🎮" [ref=e38]
+    - generic [ref=e39]:
+      - button "← Quay lại" [ref=e40]
+      - button "🎮 Vào game!" [ref=e41]

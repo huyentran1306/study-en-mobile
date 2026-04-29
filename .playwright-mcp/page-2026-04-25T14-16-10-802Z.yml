@@ -1,0 +1,236 @@
+- generic [active] [ref=e71]:
+  - alert [ref=e1]
+  - generic:
+    - generic: ✨
+    - generic: ⭐
+    - generic: 🌟
+    - generic: 💫
+    - generic: 🌈
+    - generic: 🎀
+    - generic: 💜
+    - generic: 🌸
+    - generic: 🦋
+    - generic: 🍭
+  - generic:
+    - generic: ⭐
+    - generic: ✨
+    - generic: 🌟
+    - generic: ☁️
+    - generic: 💫
+    - generic: 🌸
+    - generic: ☁️
+    - generic: ⭐
+    - generic: ✨
+    - generic: 📚
+    - generic: 🚀
+    - generic: 🌈
+  - banner [ref=e72]:
+    - generic [ref=e73]:
+      - link "StudyEN✨" [ref=e74] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e93]: StudyEN✨
+      - navigation [ref=e94]:
+        - link "🏠 Trang chủ" [ref=e95] [cursor=pointer]:
+          - /url: /
+          - button "🏠 Trang chủ" [ref=e97]:
+            - generic [ref=e98]: 🏠
+            - text: Trang chủ
+        - link "💬 Trò chuyện" [ref=e99] [cursor=pointer]:
+          - /url: /chat
+          - button "💬 Trò chuyện" [ref=e101]:
+            - generic [ref=e102]: 💬
+            - text: Trò chuyện
+        - link "📚 Từ vựng" [ref=e103] [cursor=pointer]:
+          - /url: /vocab
+          - button "📚 Từ vựng" [ref=e105]:
+            - generic [ref=e106]: 📚
+            - text: Từ vựng
+        - link "🎤 Nói" [ref=e107] [cursor=pointer]:
+          - /url: /speaking
+          - button "🎤 Nói" [ref=e109]:
+            - generic [ref=e110]: 🎤
+            - text: Nói
+        - link "🎮 Trò chơi" [ref=e111] [cursor=pointer]:
+          - /url: /games
+          - button "🎮 Trò chơi" [ref=e113]:
+            - generic [ref=e114]: 🎮
+            - text: Trò chơi
+        - link "📖 Câu chuyện" [ref=e115] [cursor=pointer]:
+          - /url: /story
+          - button "📖 Câu chuyện" [ref=e117]:
+            - generic [ref=e118]: 📖
+            - text: Câu chuyện
+        - link "🎭 Nhập vai" [ref=e119] [cursor=pointer]:
+          - /url: /roleplay
+          - button "🎭 Nhập vai" [ref=e121]:
+            - generic [ref=e122]: 🎭
+            - text: Nhập vai
+      - generic [ref=e123]:
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - img [ref=e127]
+            - generic [ref=e129]: "1"
+          - generic [ref=e130]:
+            - img [ref=e131]
+            - generic [ref=e133]: "1"
+          - generic [ref=e134]:
+            - img [ref=e135]
+            - generic [ref=e140]: "100"
+        - button "Chế độ trẻ em" [ref=e142] [cursor=pointer]:
+          - img [ref=e143]
+          - text: Chế độ trẻ em
+        - button "Toggle theme" [ref=e146] [cursor=pointer]:
+          - img [ref=e147]
+          - generic [ref=e149]: Toggle theme
+  - main [ref=e150]:
+    - generic [ref=e151]:
+      - generic [ref=e152]:
+        - generic [ref=e153]:
+          - generic [ref=e156]: Xin chào, ! 💜
+          - generic [ref=e174]:
+            - heading "Chào mừng, ! 👋" [level=1] [ref=e175]:
+              - generic [ref=e176]: Chào mừng, !
+              - generic [ref=e177]: 👋
+            - paragraph [ref=e178]: Tiếp tục hành trình ✨
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - generic [ref=e182]: "1"
+            - generic [ref=e185]:
+              - generic [ref=e186]: Cấp độ 1
+              - generic [ref=e187]: 0 / 100 Điểm KN
+          - generic [ref=e190]:
+            - generic [ref=e191]: 🔥
+            - generic [ref=e192]: 1 Ngày liên tiếp
+            - generic [ref=e193]: •
+            - generic [ref=e194]: ⭐
+            - generic [ref=e195]: Cấp độ 1
+      - generic [ref=e197]:
+        - link "💬 Luyện hội thoại Chat with AI friends and practice real conversations!" [ref=e199] [cursor=pointer]:
+          - /url: /chat
+          - generic [ref=e200]:
+            - generic [ref=e202]: 💬
+            - heading "Luyện hội thoại" [level=3] [ref=e203]:
+              - text: Luyện hội thoại
+              - img [ref=e205]
+            - paragraph [ref=e207]: Chat with AI friends and practice real conversations!
+        - link "📚 Học từ mới Learn words with cute flashcards and fun quizzes!" [ref=e209] [cursor=pointer]:
+          - /url: /vocab
+          - generic [ref=e210]:
+            - generic [ref=e212]: 📚
+            - heading "Học từ mới" [level=3] [ref=e213]:
+              - text: Học từ mới
+              - img [ref=e215]
+            - paragraph [ref=e217]: Learn words with cute flashcards and fun quizzes!
+        - link "🎤 Cải thiện kỹ năng nói Record your voice and get instant feedback!" [ref=e219] [cursor=pointer]:
+          - /url: /speaking
+          - generic [ref=e220]:
+            - generic [ref=e222]: 🎤
+            - heading "Cải thiện kỹ năng nói" [level=3] [ref=e223]:
+              - text: Cải thiện kỹ năng nói
+              - img [ref=e225]
+            - paragraph [ref=e227]: Record your voice and get instant feedback!
+        - link "🎮 Trò chơi Play fun mini-games while learning new words!" [ref=e229] [cursor=pointer]:
+          - /url: /games
+          - generic [ref=e230]:
+            - generic [ref=e232]: 🎮
+            - heading "Trò chơi" [level=3] [ref=e233]:
+              - text: Trò chơi
+              - img [ref=e235]
+            - paragraph [ref=e237]: Play fun mini-games while learning new words!
+        - link "📖 Câu chuyện Interactive stories with vocabulary adventures!" [ref=e239] [cursor=pointer]:
+          - /url: /story
+          - generic [ref=e240]:
+            - generic [ref=e242]: 📖
+            - heading "Câu chuyện" [level=3] [ref=e243]:
+              - text: Câu chuyện
+              - img [ref=e245]
+            - paragraph [ref=e247]: Interactive stories with vocabulary adventures!
+        - link "🎭 Nhập vai Practice real-life scenarios like ordering food!" [ref=e249] [cursor=pointer]:
+          - /url: /roleplay
+          - generic [ref=e250]:
+            - generic [ref=e252]: 🎭
+            - heading "Nhập vai" [level=3] [ref=e253]:
+              - text: Nhập vai
+              - img [ref=e255]
+            - paragraph [ref=e257]: Practice real-life scenarios like ordering food!
+      - generic [ref=e258]:
+        - generic [ref=e259]:
+          - generic [ref=e261]: 🔥
+          - generic [ref=e262]:
+            - heading "Thử thách hàng ngày" [level=2] [ref=e263]
+            - paragraph [ref=e264]: Complete to earn XP & coins! 💰
+        - generic [ref=e265]:
+          - generic [ref=e266]:
+            - generic [ref=e267]:
+              - generic [ref=e268]: ✏️ Fill in the Blank
+              - generic [ref=e269]: 1/3
+            - generic [ref=e270]: 🔥 0 streak
+          - generic [ref=e271]:
+            - paragraph [ref=e272]: She was so ___ that everyone listened to her speech carefully.
+            - button "Show hint" [ref=e273] [cursor=pointer]:
+              - img [ref=e274]
+              - text: Show hint
+            - generic [ref=e276]:
+              - button "eloquent" [ref=e277] [cursor=pointer]: eloquent
+              - button "ambiguous" [ref=e279] [cursor=pointer]: ambiguous
+              - button "reluctant" [ref=e281] [cursor=pointer]: reluctant
+              - button "pragmatic" [ref=e283] [cursor=pointer]: pragmatic
+      - generic [ref=e286]:
+        - link "💬 Luyện tập ngay" [ref=e287] [cursor=pointer]:
+          - /url: /chat
+          - button "💬 Luyện tập ngay" [ref=e289]:
+            - text: 💬 Luyện tập ngay
+            - img [ref=e290]
+        - link "🎮 Trò chơi" [ref=e293] [cursor=pointer]:
+          - /url: /games
+          - button "🎮 Trò chơi" [ref=e295]
+      - generic [ref=e297]:
+        - generic [ref=e298]:
+          - generic [ref=e299]:
+            - generic [ref=e301]: 🐱
+            - heading "Mochi" [level=3] [ref=e302]
+            - paragraph [ref=e303]: Cấp độ 1 • 😊
+          - generic [ref=e305]:
+            - generic [ref=e306]: 🍖 Hunger
+            - generic [ref=e307]: 80%
+          - generic [ref=e311]:
+            - generic [ref=e312]: ⚡ Energy
+            - generic [ref=e313]: 100%
+          - button "🍖 Cho ăn (5 🪙)" [ref=e316] [cursor=pointer]
+        - generic [ref=e317]:
+          - heading "🗺️ Bản đồ" [level=3] [ref=e318]
+          - generic [ref=e319]:
+            - button "🌳 Khu rừng phép thuật 0% 📍 🌿 🍄 🦊" [ref=e320] [cursor=pointer]:
+              - generic [ref=e321]:
+                - generic [ref=e322]: 🌳
+                - generic [ref=e323]:
+                  - paragraph [ref=e324]: Khu rừng phép thuật
+                  - generic [ref=e327]: 0%
+                - generic [ref=e328]: 📍
+              - generic [ref=e329]:
+                - generic [ref=e330]: 🌿
+                - generic [ref=e331]: 🍄
+                - generic [ref=e332]: 🦊
+            - button "🔒 Bãi biển nắng Mở khóa ở Cấp 5" [disabled] [ref=e333]:
+              - generic [ref=e334]:
+                - generic [ref=e335]: 🔒
+                - generic [ref=e336]:
+                  - paragraph [ref=e337]: Bãi biển nắng
+                  - paragraph [ref=e338]:
+                    - img [ref=e339]
+                    - text: Mở khóa ở Cấp 5
+            - button "🔒 Không gian vũ trụ Mở khóa ở Cấp 10" [disabled] [ref=e342]:
+              - generic [ref=e343]:
+                - generic [ref=e344]: 🔒
+                - generic [ref=e345]:
+                  - paragraph [ref=e346]: Không gian vũ trụ
+                  - paragraph [ref=e347]:
+                    - img [ref=e348]
+                    - text: Mở khóa ở Cấp 10
+          - generic [ref=e351]: Cấp độ 1 • 🌿 🍄 🦊 🌸 🦋 🌲
+        - generic [ref=e352]:
+          - heading "Hộp bí ẩn" [level=3] [ref=e353]:
+            - img [ref=e354]
+            - text: Hộp bí ẩn
+          - generic [ref=e359]: 🎁
+          - button "🎁 Mở hộp" [ref=e360] [cursor=pointer]

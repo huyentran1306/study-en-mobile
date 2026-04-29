@@ -1,0 +1,122 @@
+- generic [ref=e71]:
+  - alert [ref=e1]
+  - generic:
+    - generic: ✨
+    - generic: ⭐
+    - generic: 🌟
+    - generic: 💫
+    - generic: 🌈
+    - generic: 🎀
+    - generic: 💜
+    - generic: 🌸
+    - generic: 🦋
+    - generic: 🍭
+  - generic:
+    - generic: ⭐
+    - generic: ✨
+    - generic: 🌟
+    - generic: ☁️
+    - generic: 💫
+    - generic: 🌸
+    - generic: ☁️
+    - generic: ⭐
+    - generic: ✨
+    - generic: 📚
+    - generic: 🚀
+    - generic: 🌈
+  - banner [ref=e72]:
+    - generic [ref=e73]:
+      - link "StudyEN✨" [ref=e74] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e93]: StudyEN✨
+      - navigation [ref=e94]:
+        - link "🏠 Home" [ref=e95] [cursor=pointer]:
+          - /url: /
+          - button "🏠 Home" [ref=e97]:
+            - generic [ref=e98]: 🏠
+            - text: Home
+        - link "💬 Chat" [ref=e99] [cursor=pointer]:
+          - /url: /chat
+          - button "💬 Chat" [ref=e101]:
+            - generic [ref=e102]: 💬
+            - text: Chat
+        - link "📚 Vocabulary" [ref=e103] [cursor=pointer]:
+          - /url: /vocab
+          - button "📚 Vocabulary" [ref=e105]:
+            - generic [ref=e106]: 📚
+            - text: Vocabulary
+        - link "🎤 Speaking" [ref=e107] [cursor=pointer]:
+          - /url: /speaking
+          - button "🎤 Speaking" [ref=e109]:
+            - generic [ref=e110]: 🎤
+            - text: Speaking
+        - link "🎮 Games" [ref=e111] [cursor=pointer]:
+          - /url: /games
+          - button "🎮 Games" [ref=e113]:
+            - generic [ref=e114]: 🎮
+            - text: Games
+        - link "📖 Story" [ref=e115] [cursor=pointer]:
+          - /url: /story
+          - button "📖 Story" [ref=e117]:
+            - generic [ref=e118]: 📖
+            - text: Story
+        - link "🎭 Role Play" [ref=e119] [cursor=pointer]:
+          - /url: /roleplay
+          - button "🎭 Role Play" [ref=e121]:
+            - generic [ref=e122]: 🎭
+            - text: Role Play
+      - generic [ref=e123]:
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - img [ref=e127]
+            - generic [ref=e129]: "1"
+          - generic [ref=e130]:
+            - img [ref=e131]
+            - generic [ref=e133]: "1"
+          - generic [ref=e134]:
+            - img [ref=e135]
+            - generic [ref=e140]: "100"
+        - button "Kid Mode" [ref=e142] [cursor=pointer]:
+          - img [ref=e143]
+          - text: Kid Mode
+        - button "Toggle theme" [ref=e146] [cursor=pointer]:
+          - img [ref=e147]
+          - generic [ref=e149]: Toggle theme
+  - main [ref=e150]:
+    - generic [ref=e152]:
+      - generic [ref=e153]:
+        - generic [ref=e172]:
+          - heading "📚 Vocabulary Builder" [level=1] [ref=e173]:
+            - generic [ref=e174]: 📚 Vocabulary Builder
+          - paragraph [ref=e175]: Learn words with cute flashcards! ✨
+        - button "Add Word" [ref=e177] [cursor=pointer]:
+          - img [ref=e178]
+          - text: Add Word
+      - generic [ref=e180]:
+        - generic [ref=e181]: 🎓 Learning Progress
+        - generic [ref=e182]: 0/10 mastered
+      - generic [ref=e184]:
+        - generic [ref=e185]:
+          - button "🎴 Flashcards" [ref=e186] [cursor=pointer]
+          - button "📋 Word List" [ref=e187] [cursor=pointer]
+        - generic [ref=e189]:
+          - generic [ref=e236] [cursor=pointer]:
+            - generic [ref=e237]: 💪
+            - heading "Perseverance" [level=2] [ref=e238]
+            - paragraph [ref=e239]: /ˌpɜːrsəˈvɪrəns/
+            - button [ref=e240]:
+              - img [ref=e241]
+            - paragraph [ref=e245]: Tap to flip ✨
+          - generic [ref=e201]:
+            - button [ref=e203] [cursor=pointer]:
+              - img [ref=e204]
+            - generic [ref=e206]: 2 / 10
+            - button [active] [ref=e208] [cursor=pointer]:
+              - img [ref=e209]
+          - generic [ref=e211]:
+            - button "Mark as Learned" [ref=e213] [cursor=pointer]:
+              - img [ref=e214]
+              - text: Mark as Learned
+            - button "Reset" [ref=e217] [cursor=pointer]:
+              - img [ref=e218]
+              - text: Reset

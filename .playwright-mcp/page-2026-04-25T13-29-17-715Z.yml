@@ -1,0 +1,14 @@
+- generic:
+  - alert [ref=e1]
+  - generic [ref=e2]:
+    - generic:
+      - generic: ⭐
+      - generic: ☁️
+      - generic: 🌸
+      - generic: 🌈
+      - generic: ✨
+      - generic: 📚
+    - generic [ref=e28]:
+      - heading "What's your name, adventurer? 🎒" [level=2] [ref=e46]
+      - textbox "..." [active] [ref=e48]
+      - button "Start Adventure 🚀" [disabled] [ref=e49]

@@ -1,0 +1,27 @@
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - link "Home" [ref=e15] [cursor=pointer]:
+          - /url: /
+          - img [ref=e16]
+          - generic [ref=e18]: Home
+        - generic [ref=e19]:
+          - generic [ref=e20]: 🎮
+          - generic [ref=e21]: TestPlayer
+      - generic [ref=e22]:
+        - generic [ref=e23]: 🔢
+        - heading "2048" [level=1] [ref=e24]
+      - generic [ref=e27]: ⭐ 0
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - generic [ref=e31]: ⭐ Lv 0
+        - generic [ref=e33]: → 64
+      - generic [ref=e34]:
+        - generic [ref=e39]: "2"
+        - generic [ref=e40]: "2"
+      - button "🔄 Ván mới" [ref=e51]
+      - paragraph [ref=e52]: Mũi tên hoặc vuốt để gộp ô

@@ -1,0 +1,14 @@
+- generic:
+  - alert [ref=e1]
+  - generic [ref=e2]:
+    - generic:
+      - generic: ⭐
+      - generic: ☁️
+      - generic: 🌸
+      - generic: 🌈
+      - generic: ✨
+      - generic: 📚
+    - generic [ref=e28]:
+      - heading "Tên của bạn là gì, nhà thám hiểm? 🎒" [level=2] [ref=e46]
+      - textbox "..." [active] [ref=e48]
+      - button "Bắt đầu cuộc phiêu lưu 🚀" [disabled] [ref=e49]

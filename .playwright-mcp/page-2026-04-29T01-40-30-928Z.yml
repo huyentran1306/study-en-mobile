@@ -1,0 +1,36 @@
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - link "Home" [ref=e15] [cursor=pointer]:
+          - /url: /
+          - img [ref=e16]
+          - generic [ref=e18]: Home
+        - generic [ref=e19]:
+          - generic [ref=e20]: 🎮
+          - generic [ref=e21]: TestPlayer
+      - generic [ref=e22]:
+        - generic [ref=e23]: 🐍
+        - heading "Rắn Săn Mồi" [level=1] [ref=e24]
+      - generic [ref=e27]: ⭐ 0
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - generic [ref=e31]: ⭐ LV 1
+        - generic [ref=e32]: 0/5 🍎 → Lv2
+      - generic [ref=e33]:
+        - img [ref=e35]
+        - generic [ref=e478]: ▷
+        - generic [ref=e481]: 🍎
+        - generic [ref=e482]:
+          - generic [ref=e483]: 🐍
+          - button "▶ BẮT ĐẦU" [ref=e484]
+          - generic [ref=e485]: WASD / Mũi tên / D-pad
+      - generic [ref=e486]:
+        - button "↑" [ref=e488]
+        - button "←" [ref=e490]
+        - button "↓" [ref=e491]
+        - button "→" [ref=e492]
+      - paragraph [ref=e493]: WASD / Mũi tên để điều khiển

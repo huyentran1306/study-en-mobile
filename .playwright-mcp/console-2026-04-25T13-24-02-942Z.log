@@ -1,0 +1,3 @@
+[    3149ms] ReferenceError: __name is not defined
+    at https://study-en.trann46698.workers.dev/:10:11
+    at https://study-en.trann46698.workers.dev/:17:11

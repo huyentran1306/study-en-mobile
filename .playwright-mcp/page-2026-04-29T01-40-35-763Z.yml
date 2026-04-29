@@ -1,0 +1,35 @@
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - link "Home" [ref=e15] [cursor=pointer]:
+          - /url: /
+          - img [ref=e16]
+          - generic [ref=e18]: Home
+        - generic [ref=e19]:
+          - generic [ref=e20]: 🎮
+          - generic [ref=e21]: TestPlayer
+      - generic [ref=e22]:
+        - generic [ref=e23]: 🟦
+        - heading "Tetris" [level=1] [ref=e24]
+      - generic [ref=e27]: ⭐ 0
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - generic [ref=e31]: ⭐ Lv 1
+        - generic [ref=e32]: 📋 0 dòng
+        - generic [ref=e33]: → còn 10 dòng
+      - generic [ref=e260]:
+        - generic [ref=e262]: NEXT
+        - generic [ref=e268]:
+          - text: Space=drop
+          - text: ↑=rotate
+      - generic [ref=e269]:
+        - button "←" [ref=e270]
+        - button "↻" [ref=e271]
+        - button "↓" [ref=e272]
+        - button "→" [ref=e273]
+        - button "⬇" [ref=e274]
+      - button "▶ BẮT ĐẦU" [ref=e275]

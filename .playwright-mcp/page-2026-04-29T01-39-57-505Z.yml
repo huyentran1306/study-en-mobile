@@ -1,0 +1,19 @@
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - link "Home" [ref=e15] [cursor=pointer]:
+          - /url: /
+          - img [ref=e16]
+          - generic [ref=e18]: Home
+        - generic [ref=e19]:
+          - generic [ref=e20]: 🎮
+          - generic [ref=e21]: TestPlayer
+      - generic [ref=e22]:
+        - generic [ref=e23]: 🏀
+        - heading "Ném Bóng Rổ" [level=1] [ref=e24]
+      - generic [ref=e27]: ⭐ 0
+    - paragraph [ref=e32]: Chạm và kéo để ngắm • thả để ném 🏀
